@@ -1,3 +1,3 @@
 import Config
 
-#### Extension-specific compile-time configuration goes here, everything else should be in `Bonfire.RSS.RuntimeConfig`
+#### Extension-specific compile-time configuration goes here, everything else should be in `Bonfire.Rss.RuntimeConfig`

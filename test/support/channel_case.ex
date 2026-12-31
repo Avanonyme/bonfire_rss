@@ -1,4 +1,4 @@
-defmodule Bonfire.RSS.ChannelCase do
+defmodule Bonfire.Rss.ChannelCase do
   @moduledoc """
   This module defines the test case to be used by
   channel tests.
@@ -17,13 +17,13 @@ defmodule Bonfire.RSS.ChannelCase do
 
   use ExUnit.CaseTemplate
 
-  import Bonfire.RSS
+  import Bonfire.Rss
 
   using do
     quote do
       # Import conveniences for testing with channels
       import Phoenix.ChannelTest
-      import Bonfire.RSS.ChannelCase
+      import Bonfire.Rss.ChannelCase
 
       # The default endpoint for testing
       @endpoint Application.compile_env!(:bonfire, :endpoint_module)

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom feed</title>
+  <id>urn:uuid:0e1a3c5b-7d9f-4a2b-8c6d-1f3e5a7b9c0d</id>
+  <updated>2024-02-02T12:00:00Z</updated>
+  <entry>
+    <title>Atom entry &amp; link</title>
+    <id>urn:uuid:2d4f6a8c-3e5b-4c7d-9f1a-3b5c7d9e1f2a</id>
+    <link rel="self" type="application/atom+xml" href="https://blog.example.local/atom/feed.xml"/>
+    <link rel="alternate" type="text/html" href="https://blog.example.local/atom-one"/>
+    <published>2024-02-01T10:00:00+01:00</published>
+    <updated>2024-02-01T11:00:00Z</updated>
+    <author>
+      <name>Ann Atom</name>
+    </author>
+    <summary>Atom summary &amp; text</summary>
+    <content type="html"><![CDATA[<p>The body of the atom entry.</p>]]></content>
+  </entry>
+  <entry>
+    <title><![CDATA[Second atom entry]]></title>
+    <id>urn:uuid:9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d</id>
+    <link rel="alternate" href="https://blog.example.local/atom-two"/>
+    <updated>2024-02-02T12:00:00Z</updated>
+    <summary>Second atom summary</summary>
+  </entry>
+</feed>

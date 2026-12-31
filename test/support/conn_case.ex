@@ -1,4 +1,4 @@
-defmodule Bonfire.RSS.ConnCase do
+defmodule Bonfire.Rss.ConnCase do
   @moduledoc """
   This module defines the test case to be used by
   tests that require setting up a connection.
@@ -24,16 +24,9 @@ defmodule Bonfire.RSS.ConnCase do
       import Phoenix.ConnTest
 
       import Bonfire.UI.Common.Testing.Helpers
-
       import Phoenix.LiveViewTest
-      # import Bonfire.RSS.ConnCase, async: true
 
-      import Bonfire.RSS.Test.ConnHelpers
-      import Bonfire.RSS.Test.FakeHelpers
-
-      alias Bonfire.RSS.Fake
-      import Bonfire.RSS.Fake
-      # alias Bonfire.RSS.Web.Router.Helpers, as: Routes
+      # import Bonfire.Rss.Fake
 
       # The default endpoint for testing
       @endpoint Application.compile_env!(:bonfire, :endpoint_module)
@@ -43,7 +36,7 @@ defmodule Bonfire.RSS.ConnCase do
   end
 
   setup tags do
-    import Bonfire.RSS
+    import Bonfire.Rss
 
     Bonfire.Common.Test.Interactive.setup_test_repo(tags)
 

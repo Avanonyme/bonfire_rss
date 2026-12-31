@@ -1,3 +1,3 @@
 import Config
 
-Bonfire.RSS.RuntimeConfig.config()
+Bonfire.Rss.RuntimeConfig.config()

@@ -1,6 +1,6 @@
 Code.eval_file("mess.exs", (if File.exists?("../../lib/mix/mess.exs"), do: "../../lib/mix/"))
 
-defmodule Bonfire.RSS.MixProject do
+defmodule Bonfire.Rss.MixProject do
   use Mix.Project
 
   def project do
@@ -23,11 +23,27 @@ defmodule Bonfire.RSS.MixProject do
       compilers: Mix.compilers() ++ [:surface],
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
+      description: "An extension for Bonfire",
+        homepage_url: "https://bonfirenetworks.org/",
+        source_url: "https://github.com/bonfire-networks/bonfire_rss",
+        package: [
+          licenses: ["AGPL-3.0"],
+          links: %{
+            "Repository" => "https://github.com/bonfire-networks/bonfire_rss",
+            "Hexdocs" => "https://hexdocs.pm/bonfire_rss"
+          }
+        ],
+        docs: [
+          # The first page to display from the docs
+          main: "readme",
+          # extra pages to include
+          extras: ["README.md"]
+        ],
       deps:
         Mess.deps([
-          # {:mox, "~> 1.2", only: [:test]},
           {:phoenix_live_reload, "~> 1.2", only: :dev},
-          {:floki, ">= 0.0.0", only: [:dev, :test]}
+          {:floki, ">= 0.0.0", only: [:dev, :test]},
+          {:ex_doc, ">= 0.0.0", only: :dev, runtime: false}
         ])
     ]
   end
