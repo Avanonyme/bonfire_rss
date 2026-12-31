@@ -21,6 +21,10 @@ URL → detect/fetch → Floki parse → staged files → Oban materialize job
                                       ↘ per-user subscription → later syncs
 ```
 
+## Filtering architecture
+
+The `design/filtering` branch adds [the per-subscription filtering architecture](docs/filtering-architecture.md): extension-only include/exclude phrases persisted in existing subscription `stage_options` and applied before import jobs are queued. That branch changes documentation only; it does not implement filtering.
+
 ## Architecture map
 
 Bonfire extensions are Mix dependencies, not plugins loaded from arbitrary directories. [`mix.exs`](mix.exs) names the `:bonfire_rss` OTP app, enables the Surface compiler, and loads dependency declarations through `Mess`; [`deps.git`](deps.git) needs only three Bonfire dependencies:
